@@ -1,6 +1,6 @@
 # Breno Clasen
 
-Desenvolvedor de Software em Joinville/SC. Construo aplicações web e automações com JavaScript e Python, do protótipo ao deploy.
+Desenvolvedor de Software. Construo aplicações web e automações com JavaScript e Python, do protótipo ao deploy.
 
 **Principais:** JavaScript · Python · Desenvolvimento web
 **Também uso:** HTML5 · CSS3 · Tailwind CSS · Supabase (PostgreSQL) · Git/GitHub · Netlify · Figma
